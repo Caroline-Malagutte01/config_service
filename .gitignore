@@ -1,0 +1,17 @@
+# Ignorar pastas
+node_modules/
+dist/
+target/
+ 
+# Ignorar arquivos de configuração local
+*.log
+*.env
+*.iml
+ 
+# Ignorar sistema operacional
+.DS_Store
+Thumbs.db
+ 
+# Ignorar IDEs
+.vscode/
+.idea/
